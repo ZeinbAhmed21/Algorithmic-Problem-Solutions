@@ -1,5 +1,8 @@
 # Algorithms Practical Tasks 2024
 
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=2b2b2b&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Algorithms-0b7285?style=flat-square&labelColor=2b2b2b" alt="Algorithms"></p>
+
 This repository contains solutions for *10 algorithmic tasks* from the "Algorithms Tasks 2024" project. Each task includes:
 
 - Problem description
