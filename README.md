@@ -1,42 +1,49 @@
 # Algorithms Practical Tasks 2024
 
 <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&labelColor=2b2b2b&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Algorithms-0b7285?style=flat-square&labelColor=2b2b2b" alt="Algorithms"></p>
+<img src="https://img.shields.io/badge/Algorithms-0b7285?style=flat-square&labelColor=2b2b2b" alt="Algorithms">
+<img src="https://img.shields.io/badge/Tasks-10-6b7280?style=flat-square&labelColor=2b2b2b" alt="10 tasks"></p>
 
-This repository contains solutions for *10 algorithmic tasks* from the "Algorithms Tasks 2024" project. Each task includes:
+Ten classic algorithm problems, worked end to end. Every task folder holds the problem statement, worked examples, the reasoning behind the approach, the Python solution, and its time and space complexity.
 
-- Problem description
-- Example inputs and outputs
-- Algorithm explanation
-- Pseudo-code
-- Time & space complexity analysis
-- Python implementation
+The full written submission is also collected in [`algo_tasks_final.pdf`](algo_tasks_final.pdf).
 
----
+## Run a solution
 
-## 📚 List of Projects
+Each task is a standalone Python 3 script with no dependencies:
 
-| No | Project Title | Description |
-|----|----------------|-------------|
-| 1 | [Max Product of Three] | Find the maximum product of any triplet in an array. |
-| 2 | [Triangle Triplets] | Count all valid triangular triplets in an array. |
-| 3 | [Balanced String] | Find the longest balanced substring. |
-| 4 | [Birthday Cake Candles] | Identify the tallest candles and symmetry. |
-| 5 | [Diagonal Difference] | Calculate the absolute difference between matrix diagonals. |
-| 6 | [Wiggle Sort] | Reorder array elements in wave pattern. |
-| 7 | [Merge and Find Kth Element] | Merge two arrays and find the Kth smallest element. |
-| 8 | [Dominator] | Find the dominator value and its indices. |
-| 9 | [Distinct Values Stream] | Count distinct values in a large streamed dataset. |
-| 10 | [Median of Two Sorted Arrays] | Compute the median of two sorted arrays efficiently. |
+```bash
+python "1- Max Product Of Three/Max Product Of Three .py"
+python "8- Dominator/Dominator .py"
+```
 
----
+## The ten tasks
 
-## 👩‍💻 Collaboration
+| # | Problem | What it asks | Folder |
+|---|---------|--------------|--------|
+| 1 | Max Product of Three | Largest product of any triplet in an array | [1- Max Product Of Three](1-%20Max%20Product%20Of%20Three) |
+| 2 | Triangle Triplets | Count the triplets that can form a triangle | [2- Triangle Triplets](2-%20Triangle%20Triplets) |
+| 3 | Balanced String | Longest balanced substring | [3- balanced string](3-%20balanced%20string) |
+| 4 | Birthday Cake Candles | Tallest candles and symmetry | [4-Birthday Cake Candles](4-Birthday%20Cake%20Candles) |
+| 5 | Diagonal Difference | Absolute difference between matrix diagonals | [5-Diagonal Difference](5-Diagonal%20Difference) |
+| 6 | Wiggle Sort | Reorder an array into a wave pattern | [6- Wiggle Sort](6-%20Wiggle%20Sort) |
+| 7 | K-th Element of Two Sorted Arrays | Merge and pick the K-th smallest element | [7- K-th Element of Two Sorted Arrays](7-%20K-th%20Element%20of%20Two%20Sorted%20Arrays) |
+| 8 | Dominator | Find the dominator value and its indices | [8- Dominator](8-%20Dominator) |
+| 9 | Distinct Values | Count distinct values in a streamed dataset | [9- Distinct](9-%20Distinct) |
+| 10 | Median of Two Sorted Arrays | Median of two sorted arrays, done efficiently | [10- Median of Two Sorted Arrays](10-%20Median%20of%20Two%20Sorted%20Arrays) |
 
-This project was done *in collaboration with Ibrahim Hamdy Ibrahim*.
+## What each folder contains
 
-- *Email:* ihamdy719@gmail.com  
-- *GitHub:* https://github.com/ihamdy719
+- **Problem statement** with the constraints
+- **Example inputs and outputs**
+- **Approach**: the reasoning, plus pseudo-code
+- **Complexity**: time and space, with the reason it holds
+- **Solution**: a runnable `.py` file
 
----
-## Thank you
+## Collaboration
+
+Built with [Ibrahim Hamdy Ibrahim](https://github.com/ihamdy719) (ihamdy719@gmail.com).
+
+## License
+
+See [LICENSE](LICENSE).
